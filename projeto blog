@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giro Europa - Por Ana Clara Wagner</title>
+    <style>
+        /* ==========================================
+           RESET E CONFIGURAÇÕES GERAIS
+           ========================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f5f7fa;
+            color: #2c3e50;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ==========================================
+           HEADER (ASSINADO POR ANA CLARA)
+           ========================================== */
+        header {
+            background: linear-gradient(135deg, #d35400 0%, #c0392b 100%);
+            color: #fff;
+            text-align: center;
+            padding: 50px 20px;
+            margin-bottom: 30px;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            font-size: 2.3rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .autor {
+            margin-top: 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            background-color: rgba(255, 255, 255, 0.25);
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        /* ==========================================
+           CARD PRINCIPAL DE NOTÍCIA
+           ========================================== */
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 6px solid #e67e22;
+        }
+
+        .card h2 {
+            color: #c0392b;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .card .subtitulo {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        /* ==========================================
+           ESTILIZAÇÃO DA IMAGEM (OBJECT-FIT)
+           ========================================== */
+        .container-imagem {
+            width: 100%;
+            height: 350px; /* Altura fixa para testar o comportamento do CSS */
+            background-color: #eaeded;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .container-imagem img {
+            width: 100%;
+            height: 100%;
+            /* DICA DE CSS: Altere de 'cover' para 'contain' para ver a diferença de comportamento */
+            object-fit: cover; 
+        }
+
+        /* ==========================================
+           TEXTO E CAIXA DE ALERTA (PADDING/MARGIN)
+           ========================================== */
+        .conteudo-noticia {
+            font-size: 1.1rem;
+            color: #34495e;
+            margin-bottom: 25px;
+        }
+
+        .alerta-impacto {
+            background-color: #fdf2e9;
+            border-left: 4px solid #e67e22;
+            /* Demonstração prática do Modelo de Caixa: */
+            padding: 20px;          /* Espaçamento interno (conforto visual do texto) */
+            margin: 20px 0;         /* Espaçamento externo (afasta dos outros parágrafos) */
+            border-radius: 4px;
+        }
+
+        .alerta-impacto h3 {
+            color: #d35400;
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+
+        .alerta-impacto p {
+            font-size: 1rem;
+            color: #6e7a8a;
+            margin: 0;
+        }
+
+        /* ==========================================
+           FOOTER
+           ========================================== */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #2c3e50;
+            color: #fff;
+            margin-top: 50px;
+            border-radius: 12px 12px 0 0;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Giro Europa: Plantão de Notícias</h1>
+        <p>Conceitos de CSS aplicados aos fatos do continente europeu</p>
+        <div class="autor">Editora: Ana Clara Wagner</div>
+    </header>
+
+    <main class="container">
+
+        <article class="card">
+            <h2>Ondas de Calor e Impacto nos Transportes</h2>
+            <p class="subtitulo">Europa enfrenta temperaturas próximas de 40°C e clima severo afeta infraestrutura.</p>
+            
+            <div class="container-imagem">
+                <img src="https://picsum.photos/1200/800?random=25" alt="Trens na Europa sob forte calor">
+            </div>
+
+            <div class="conteudo-noticia">
+                <p>O continente europeu está em alerta máximo devido a uma intensa massa de ar quente que elevou os termômetros a marcas próximas de 40°C em várias regiões. Além dos cuidados com a saúde pública, o calor extremo acendeu um sinal vermelho na infraestrutura de transportes.</p>
+                
+                <div class="alerta-impacto">
+                    <h3>Foco na França: Rede SNCF afetada</h3>
+                    <p>O calor escaldante dilata os trilhos de aço e sobrecarrega os cabos elétricos aéreos. Como medida de segurança para evitar acidentes, a operadora ferroviária francesa SNCF foi forçada a aplicar reduções de velocidade, cancelamentos em massa e alterações severas nos horários dos serviços de trens recentemente.</p>
+                </div>
+
+                <p>Especialistas alertam que os sistemas de transporte europeus precisarão passar por adaptações urgentes nos próximos anos para suportar os verões cada vez mais rigorosos do continente.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; Portal Desenvolvido por Ana Clara Wagner para o Portfólio do GitHub.</p>
+    </footer>
+
+</body>
+</html>
